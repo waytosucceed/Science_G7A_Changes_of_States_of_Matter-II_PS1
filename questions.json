@@ -1,0 +1,38 @@
+{
+  "heading": "G7AU_Changes in States of Matter-II",
+  "topics": [
+    {
+      "heading": "Changes in States of Matter-II",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "What is melting? Give at least two examples of melting. (3 marks)",
+          "text_area": "",
+          "answer": ["When a solid is heated, its particles gain more kinetic energy, and at a certain point they get enough energy to leave their fixed positions. As a result, the particles start moving past each other, and the solid begins to change into a liquid. This process is called “Melting”.<br>The specific temperature at which this change occurs is called the “melting point”, which is different for different solids.<br><b>Examples:</b><br>Butter melting on a hot pan.<br>Chocolate melting in our hands.<br>Ice melting into water."]
+        },
+        {
+          "questionNo": 2,
+          "type": "long",
+          "question": "Describe the processes of sublimation, and deposition. Explain how each process occurs and give examples for each. (5 marks)",
+          "text_area": "",
+          "answer": ["<b>Sublimation:</b> When a solid is heated, some of its particles gain enough kinetic energy to directly change into the gaseous state without passing through the liquid state. This process is called “Sublimation”.<br><b>Examples:</b> Dry ice changes directly into gas, camphor sublime into vapor, naphthalene balls slowly disappear into vapor.<br><br><b>Deposition:</b>When a gas is cooled or the pressure is increased, some of its particles lose enough kinetic energy to directly change into the solid state without passing through the liquid state. This process is called “Deposition”.<br><b>Examples:</b>Frost forming on grass, leaves, or cars, snow formation in clouds, soot and carbon particles depositing from smoke onto walls or chimneys."]
+        },
+        {
+          "questionNo": 3,
+          "type": "long",
+          "question": "Describe the processes of condensation and freezing. Explain how each process occurs and give examples for each. (5 marks)",
+          "text_area": "",
+          "answer": ["<b>Condensation:</b> When a gas is cooled, its particles lose kinetic energy, and at a certain point they slow down and come closer together. As a result, the gas begins to change into a liquid. This process is called “Condensation”.<br><b>Examples:</b> Dew drops on grass, steam turning into water droplets, mist on the car window.<br><br><b>Freezing:</b> When a liquid is cooled, its particles lose kinetic energy, and at a certain point they slow down enough to settle into fixed positions. As a result, the liquid begins to change into a solid. This process is called “Freezing or Solidification”.<br>The specific temperature at which this change occurs is called the “freezing point”.<br><b>Examples:</b> Water freezes into ice cubes at 0°C, ice cream mixture freezes into ice cream, juice freezes into ice pops."]
+        },
+        {
+          "questionNo": 4,
+          "type": "short",
+          "question": "From the given heating curve of water, identify the freezing point and the boiling point of water. Also explain the state of water at these points and in between them.<br><img width='40%' src='./assests/1.png'><br>(3 marks)",
+          "text_area": "",
+          "answer": ["As shown in the given heating curve of water, the freezing point of water is 0 °C and the boiling point of water is 100 °C<br>At its freezing point (0°C), water freezes and becomes ice. As the temperature rises above 0°C, ice melts into liquid water. When it reaches its boiling point (100°C), liquid water changes into steam. This shows that water changes from solid to liquid to gas as it is heated."]
+        }
+      ]
+    }
+  ]
+}
